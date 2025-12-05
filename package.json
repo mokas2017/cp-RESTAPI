@@ -1,0 +1,31 @@
+{
+  "name": "cp-restapi",
+  "version": "1.0.0",
+  "description": "REST API checkpoint project",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server",
+    "start": "node server",
+    "lint": "eslint .",
+    "test": "npm run lint && npm run unit",
+    "unit": "echo \"Add your test runner here\""
+  },
+  "author": "Med Karim SLOUMA",
+  "keywords": [
+    "rest",
+    "api",
+    "express",
+    "mongoose"
+  ],
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.0.0"
+  },
+  "devDependencies": {
+    "dotenv": "^17.2.3",
+    "nodemon": "^3.1.11"
+  }
+}
